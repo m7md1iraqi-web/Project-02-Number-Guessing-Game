@@ -1,0 +1,1 @@
+A simple Number Guessing Game developed using C++. The program generates a random number between 1 and 100, and the player tries to guess the correct number. It provides hints after each guess and counts the number of attempts.
