@@ -14,11 +14,11 @@ public:
 	}
 	void play() {
 		cout << "----------------------------------" << endl;
-		cout << "------------wellcome---------------" << endl;
+		cout << "------------welcome---------------" << endl;
 		cout << "gusse and from 1 to 100:" << endl;
 		while (guess != number) {
 
-			cout << "enter the numper " << endl;
+			cout << "enter the number " << endl;
 			cin >> guess;
 			x++;
 			if (guess > number) {
